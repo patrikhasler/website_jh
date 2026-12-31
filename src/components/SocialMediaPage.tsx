@@ -1,7 +1,7 @@
 const socialImpact = [
   "$4.0M Earned Media Value",
   "Ranked #2 globally during the Olympic Games",
-  "48k Instagram",
+  "49k Instagram",
   "98k TikTok",
   "75+ million Olympic views",
   "“Tiramisu Man” viral Olympic story",

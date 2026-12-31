@@ -1,7 +1,7 @@
 type TimelineEntry = {
   year: string;
   title: string;
-  description: string;
+  description?: string;
   highlights?: string[];
 };
 
@@ -9,7 +9,11 @@ const timeline: TimelineEntry[] = [
   {
     year: "2026/27",
     title: "Season Highlights",
-    description: "2nd Place Halfpipe during World Challenge Event in New Zealand"
+    highlights: [
+      "2nd Place Halfpipe during World Challenge Event in New Zealand",
+      "First World Cup Podium: 3rd Place Slopestyle in Breckenridge, December 2026",
+      "Nominee for Athlete of the Year in my home canton, 2026"
+    ]
   },
   {
     year: "2025/26",
@@ -108,7 +112,8 @@ export function CareerPage() {
           <dl className="grid gap-x-8 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
             {[
               { value: "1", suffix: "X", label: "Olympics", detail: "3 Starts" },
-              { value: "6", suffix: "+", label: "Top 10 World Cup Finishes" },
+              { value: "7", suffix: "+", label: "Top 10 World Cup Finishes" },
+              { value: "1", suffix: "X", label: "World Cup Podium" },
               { value: "4", suffix: "X", label: "Snow League Participations" },
               { value: "2", suffix: "X", label: "Junior World Champ Podiums" },
               { value: "1", suffix: "X", label: "European Cup Overall Title" },
@@ -191,9 +196,11 @@ export function CareerPage() {
                 <h3 className="mb-2 font-display text-xl uppercase leading-snug text-white sm:text-2xl">
                   {entry.title}
                 </h3>
-                <p className="font-sans text-[0.9rem] leading-relaxed text-white/60">
-                  {entry.description}
-                </p>
+                {entry.description ? (
+                  <p className="font-sans text-[0.9rem] leading-relaxed text-white/60">
+                    {entry.description}
+                  </p>
+                ) : null}
                 {entry.highlights ? (
                   <ul className="mt-4 grid gap-2 sm:grid-cols-2 sm:gap-x-8">
                     {entry.highlights.map((highlight) => (
