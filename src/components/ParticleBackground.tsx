@@ -23,7 +23,13 @@ export function ParticleBackground() {
     const camera = new THREE.PerspectiveCamera(55, window.innerWidth / window.innerHeight, 0.1, 1200);
     camera.position.set(0, 0, 120);
 
-    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    // The background is decorative: without WebGL, skip it instead of crashing the whole page.
+    let renderer: THREE.WebGLRenderer;
+    try {
+      renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+    } catch {
+      return;
+    }
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.8));
     renderer.setSize(window.innerWidth, window.innerHeight);
     container.appendChild(renderer.domElement);
