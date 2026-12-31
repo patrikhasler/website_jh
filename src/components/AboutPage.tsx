@@ -5,7 +5,8 @@ const achievements = [
   { value: "4X", label: "Snow League" },
   { value: "2X", label: "Junior World Championship Halfpipe Podiums" },
   { value: "🏆", label: "European Cup Overall Halfpipe" },
-  { value: "🏆", label: "Junior Athlete of the Year 2023" }
+  { value: "🏆", label: "Junior Athlete of the Year 2023" },
+  { value: "1X", label: "Nominee, “Athlete of the Year 2026”", detail: "Canton of Thurgau, Switzerland" }
 ];
 
 export function AboutPage() {

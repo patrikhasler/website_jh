@@ -12,7 +12,7 @@ const timeline: TimelineEntry[] = [
     highlights: [
       "2nd Place Halfpipe during World Challenge Event in New Zealand",
       "First World Cup Podium: 3rd Place Slopestyle in Breckenridge, December 2026",
-      "Nomination for the “Athlete of the Year 26” award in my home canton"
+      "Nominated for “Athlete of the Year 2026” in my home state (canton) of Thurgau, Switzerland"
     ]
   },
   {
@@ -117,7 +117,13 @@ export function CareerPage() {
               { value: "4", suffix: "X", label: "Snow League Participations" },
               { value: "2", suffix: "X", label: "Junior World Champ Podiums" },
               { value: "1", suffix: "X", label: "European Cup Overall Title" },
-              { value: "2023", suffix: "", label: "Junior Athlete of the Year" }
+              { value: "2023", suffix: "", label: "Junior Athlete of the Year" },
+              {
+                value: "1",
+                suffix: "X",
+                label: "Nominee, “Athlete of the Year 2026”",
+                detail: "Canton of Thurgau, Switzerland"
+              }
             ].map(({ value, suffix, label, detail }) => (
               <div
                 key={label}
