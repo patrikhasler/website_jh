@@ -12,7 +12,7 @@ const timeline: TimelineEntry[] = [
     highlights: [
       "2nd Place Halfpipe during World Challenge Event in New Zealand",
       "First World Cup Podium: 3rd Place Slopestyle in Breckenridge, December 2026",
-      "Nominee for Athlete of the Year in my home canton, 2026"
+      "Nomination for the “Athlete of the Year 26” award in my home canton"
     ]
   },
   {
